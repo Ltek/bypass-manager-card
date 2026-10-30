@@ -2,7 +2,7 @@
 
 [![Add to HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Ltek&repository=bypass-manager-card&category=plugin)
 
-Current build: **v2026.10.15.36** · full history in [CHANGELOG.md](CHANGELOG.md)
+Current build: **v2026.10.30.37** · full history in [CHANGELOG.md](CHANGELOG.md)
 
 A Home Assistant Dashboard card for **all** your bypass helpers: security zones, doors, windows,
 motion, lights, scenes, locks, weather and anything else. It finds every bypass `input_boolean`

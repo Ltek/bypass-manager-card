@@ -1,5 +1,9 @@
 # Changelog
 
+## v2026.10.30.37
+
+- **Named "Bypass & Timer Manager Card (Ltek)" in Home Assistant's *Add card* picker**, matching its HACS name, so searching "Ltek" finds it. The card type is unchanged, so existing dashboards are not affected.
+
 ## v2026.10.15.36
 
 **New**

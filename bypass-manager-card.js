@@ -1,5 +1,5 @@
 // Bypass & Timer Manager Card — Home Assistant Dashboard card for bypass switches + timers
-// Version: v2026.10.15.36
+// Version: v2026.10.30.37
 //
 // Finds every bypass input_boolean and timer (by entity-ID prefix or by HA label),
 // pairs each switch with the timer of the same name, groups them by type and gives
@@ -34,7 +34,7 @@
 // interpolated into it); per-card values are custom properties set inline on the
 // card root. The card renders once and patches itself on every state change.
 
-const BUILD_NUMBER = 'v2026.10.15.36';
+const BUILD_NUMBER = 'v2026.10.30.37';
 const VERSION = BUILD_NUMBER.slice(1);
 const CARD_TAG = 'bypass-manager-card';
 const EDITOR_TAG = 'bypass-manager-card-editor';
@@ -2061,7 +2061,7 @@ window.customCards = window.customCards || [];
 if (!window.customCards.some((c) => c.type === CARD_TAG)) {
   window.customCards.push({
     type: CARD_TAG,
-    name: 'Bypass & Timer Manager Card',
+    name: 'Bypass & Timer Manager Card (Ltek)',
     description: 'Finds every bypass switch and timer, pairs and groups them, with full timer control.',
     preview: false,
     documentationURL: 'https://github.com/Ltek/bypass-manager-card',
